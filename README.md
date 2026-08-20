@@ -1,0 +1,1 @@
+Create a generative fractal tree that grows with adjustable branching angle, depth, and length, plus a gentle wind sway. Include a regenerate button, color palette controls, and optional leaf or blossom overlays. Animate growth on load so the tree feels alive.
