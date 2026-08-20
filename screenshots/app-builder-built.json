@@ -1,0 +1,37 @@
+{
+  "url": "http://127.0.0.1:8081/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Arbor",
+      "hasCanvas": true,
+      "bodyTextLen": 222,
+      "bodyTextHash": "eea251cdd80b7d8ef5cb3d3bbec1e046031b4a946b91684e7841ed32f3df7dec",
+      "bodyTextPrefix": "Arbor Living fractal trees Sign in Regenerate Grow Branching ang",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Arbor",
+      "hasCanvas": true,
+      "bodyTextLen": 50,
+      "bodyTextHash": "a4806c86aef107a81890771f6067c0f0b5bc7106231394d13630cee817e6093a",
+      "bodyTextPrefix": "Arbor Living fractal trees Sign in Regenerate Grow",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-built.json",
+  "divergesFromBaseline": false,
+  "baselineReasons": []
+}
